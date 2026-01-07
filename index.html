@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MoongGrade – Quality Grading Report</title>
+  <meta name="description" content="AI-Powered Image-Based Quality Classification for Green Gram Export and Local Retail Markets">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__badge">AI-Powered</div>
+    <h1>MoongGrade</h1>
+    <p class="hero__tag">Sort, Grade, Trade, Upgrade.</p>
+    <p class="hero__lede">AI-Powered Image-Based Quality Classification for Green Gram Export and Local Retail Markets.</p>
+    <div class="hero__actions">
+      <a class="btn btn-primary" href="#upload">Start Analysis</a>
+      <a class="btn btn-ghost" href="#report">View Sample Report</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel" id="grade-system">
+    <section class="panel grade-system" id="grade-system">
+      <div class="panel__head">
+        <h2>Grade System</h2>
+        <p>Always classify each sample into exactly one grade. No rejections.</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <h4>Export Market Mapping</h4>
+          <div class="table">
+            <div class="table__row table__head"><span>Code</span><span>Name</span></div>
+            <div class="table__row"><span>G1</span><span>Export Prime</span></div>
+            <div class="table__row"><span>G2</span><span>Export Select</span></div>
+            <div class="table__row"><span>G3</span><span>Market Standard</span></div>
+            <div class="table__row"><span>G4</span><span>Processing Grade</span></div>
+          </div>
+        </div>
+        <div>
+          <h4>Commercial Grade Mapping</h4>
+          <div class="table">
+            <div class="table__row table__head"><span>Grade</span><span>Name</span></div>
+            <div class="table__row"><span>FAQ</span><span>Fair Average Quality</span></div>
+            <div class="table__row"><span>Standard</span><span>Standard Grade</span></div>
+            <div class="table__row"><span>Premium</span><span>Premium Grade</span></div>
+            <div class="table__row"><span>Sortex</span><span>Sortex Grade</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel features" id="features">
+      <div class="panel__head">
+        <h2>Smart Workflow</h2>
+        <p>Capture, classify, consolidate, and report in one streamlined flow.</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <h3>Image Analysis</h3>
+          <p>Capture and analyze grain samples with AI-powered computer vision.</p>
+        </article>
+        <article class="card">
+          <h3>Smart Grading</h3>
+          <p>Automatic classification into G1–G4 export and commercial grades.</p>
+        </article>
+        <article class="card">
+          <h3>Lot Consolidation</h3>
+          <p>Multi-sample analysis with AI weighting and worst-case rules.</p>
+        </article>
+        <article class="card">
+          <h3>Buyer Reports</h3>
+          <p>Professional PDF reports with complete quality documentation.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel pipeline" id="pipeline">
+      <div class="panel__head">
+        <h2>Grading Pipeline</h2>
+        <p>Deterministic stages from acquisition to assignment with no rejection path.</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card"><h4>Quality Definition & Rules</h4><p>Fixed numeric thresholds for export and domestic mapping.</p></article>
+        <article class="card"><h4>Image Acquisition</h4><p>Single-layer grains, no overlap, controlled lighting and distance.</p></article>
+        <article class="card"><h4>Image Validation</h4><p>Blur, overlap, lighting, background checks; prompt retake if weak.</p></article>
+        <article class="card"><h4>Cleaning & Normalization</h4><p>Brightness/contrast balance, shadow minimization, color calibration.</p></article>
+        <article class="card"><h4>Grain Identification</h4><p>Separate touching grains, assign IDs, count total grains.</p></article>
+        <article class="card"><h4>Visual Feature Measurement</h4><p>Size, color, shape/integrity, immature/shrivelled, foreign matter.</p></article>
+        <article class="card"><h4>Aggregation</h4><p>Compute % whole, broken, immature, foreign matter, color-acceptable.</p></article>
+        <article class="card"><h4>Grade Scoring</h4><p>Weighted: color 30, size 25, broken 20, immature 15, foreign 10.</p></article>
+        <article class="card"><h4>Grade Assignment</h4><p>Borderlines go lower grade; mandatory assignment, no rejects.</p></article>
+      </div>
+    </section>
+
+    <section class="panel" id="validation">
+      <div class="panel__head">
+        <h2>Image Validation & Cleaning</h2>
+        <p>Upfront checks to ensure consistent analysis input.</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h4>Validation Checks</h4>
+          <ul class="list">
+            <li>Blur detection</li>
+            <li>Grain overlap detection</li>
+            <li>Lighting uniformity</li>
+            <li>Background correctness</li>
+            <li>Fail action: prompt retake (never reject sample)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>Cleaning & Normalization</h4>
+          <ul class="list">
+            <li>Brightness normalization</li>
+            <li>Shadow minimization</li>
+            <li>Color calibration</li>
+            <li>Grain-background separation</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" id="features-measurement">
+      <div class="panel__head">
+        <h2>Feature Measurement & Thresholds</h2>
+        <p>Measured parameters drive scoring, confidence, and explainability.</p>
+      </div>
+      <div class="table">
+        <div class="table__row table__head"><span>Feature</span><span>Outputs</span><span>Classification</span></div>
+        <div class="table__row"><span>Size Measurement</span><span>Length, Width, Area, Thickness proxy</span><span>Small / Medium / Bold</span></div>
+        <div class="table__row"><span>Color Analysis</span><span>% acceptable green, % discolored</span><span>High/Med/Low uniformity</span></div>
+        <div class="table__row"><span>Shape & Integrity</span><span>% broken, % deformed</span><span>Intact / Minor defects / Broken</span></div>
+        <div class="table__row"><span>Immature / Shrivelled</span><span>% immature</span><span>Within limit / Above limit</span></div>
+        <div class="table__row"><span>Foreign Matter</span><span>% foreign matter by count</span><span>Clean / Needs sorting</span></div>
+      </div>
+    </section>
+
+    <section class="panel" id="scoring">
+      <div class="panel__head">
+        <h2>Grade Scoring Logic</h2>
+        <p>Weighted model with mandatory assignment and lower-grade bias on borderlines.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card"><h4>Weights</h4><p>Color 30, Size 25, Broken 20, Immature 15, Foreign 10.</p></div>
+        <div class="card"><h4>Assignment Rules</h4><p>Meets highest thresholds → top grade; minor deviations → next lower; borderlines → lower grade; never reject.</p></div>
+        <div class="card"><h4>Explainability</h4><p>Confidence %, reasons for grade, downgrade factors surfaced in report.</p></div>
+      </div>
+    </section>
+
+    <section class="panel principles" id="principles">
+      <div class="panel__head">
+        <h2>Core Principles</h2>
+        <p>Every sample gets a grade. No rejections. Transparent logic.</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="pill">
+          <div class="pill__icon">✓</div>
+          <div>
+            <h4>Never Reject</h4>
+            <p>Always classify into one grade. No sample is rejected.</p>
+          </div>
+        </article>
+        <article class="pill">
+          <div class="pill__icon">⚖</div>
+          <div>
+            <h4>Transparent Scoring</h4>
+            <p>Clear criteria with confidence scores and explanations.</p>
+          </div>
+        </article>
+        <article class="pill">
+          <div class="pill__icon">🛡</div>
+          <div>
+            <h4>Buyer Protection</h4>
+            <p>Worst-case rules ensure quality consistency and trust.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="panel metrics" id="metrics">
+      <div class="panel__head">
+        <h2>By The Numbers</h2>
+        <p>Fast, deterministic grading with export-ready outputs.</p>
+      </div>
+      <div class="grid grid-4 metric-grid">
+        <div class="metric"><div class="metric__value">4</div><div class="metric__label">Grade Classifications</div><div class="metric__hint">G1 to G4</div></div>
+        <div class="metric"><div class="metric__value">5</div><div class="metric__label">Quality Parameters</div><div class="metric__hint">Comprehensive Analysis</div></div>
+        <div class="metric"><div class="metric__value">94%+</div><div class="metric__label">AI Confidence</div><div class="metric__hint">Typical Accuracy</div></div>
+        <div class="metric"><div class="metric__value">&lt;30s</div><div class="metric__label">Analysis Time</div><div class="metric__hint">Fast Results</div></div>
+      </div>
+    </section>
+
+    <section class="panel upload" id="upload">
+      <div class="upload__info">
+        <h2>Capture Sample Image</h2>
+        <p>Upload a single sample image of Moong Dal for quality analysis.</p>
+        <ul>
+          <li>Spread grains in a single layer; avoid overlap.</li>
+          <li>Use consistent lighting and a clean background.</li>
+          <li>Supported formats: JPG, PNG, JPEG.</li>
+        </ul>
+      </div>
+      <div class="upload__box">
+        <p class="upload__title">Sample Upload</p>
+        <div class="upload__drop" id="dropZone">
+          <span id="dropLabel">Drag and drop or click to browse</span>
+          <input type="file" id="fileInput" accept="image/*" aria-label="Upload sample image">
+        </div>
+        <img id="preview" class="upload__preview hidden" alt="Preview" />
+        <p class="upload__hint" id="uploadStatus">Please upload a sample image to proceed with analysis.</p>
+        <button class="btn btn-primary" type="button" id="analyzeBtn">Analyze Image</button>
+        <p class="muted" id="analysisStatus">Awaiting sample image.</p>
+      </div>
+    </section>
+
+    <section class="panel progress hidden" id="progressSection">
+      <div class="panel__head">
+        <h2>Analyzing Samples</h2>
+        <p>AI-powered quality assessment in progress...</p>
+      </div>
+      <div class="progress__bar">
+        <div class="progress__fill" id="progressFill" style="width: 0%"></div>
+      </div>
+      <p class="progress__hint" id="progressHint">Processing single sample with AI-powered analysis...</p>
+    </section>
+
+    <section class="panel results hidden" id="resultsSection">
+      <div class="panel__head">
+        <h2>Sample Analysis Results</h2>
+        <p>Detailed quality assessment and grading results.</p>
+      </div>
+      <div class="grid grid-3 results__grid">
+        <div class="card">
+          <h4>Classification Summary</h4>
+          <p class="badge">Final Grade</p>
+          <p class="grade" id="gradeValue">G2</p>
+          <p class="sub" id="exportName">Export Classification: Export Select</p>
+        </div>
+        <div class="card">
+          <h4>Grains Analyzed</h4>
+          <p class="stat" id="grainCount">245</p>
+          <p class="sub">Individual grains measured for size, color, defects.</p>
+        </div>
+        <div class="card">
+          <h4>Key Observations</h4>
+          <ul class="list" id="obsList">
+            <li>High color uniformity; minimal discoloration.</li>
+            <li>Broken grains below threshold; low foreign matter.</li>
+            <li>Confidence: High.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="results__table">
+        <div class="results__row header"><span>Parameter</span><span>Measured</span><span>Threshold</span><span>Status</span></div>
+        <div class="results__row"><span>Grain Size Uniformity</span><span id="sizeVal">88%</span><span>≥ 80%</span><span class="status pass" id="sizeStatus">✓ Pass</span></div>
+        <div class="results__row"><span>Color Uniformity</span><span id="colorVal">90%</span><span>≥ 85%</span><span class="status pass" id="colorStatus">✓ Pass</span></div>
+        <div class="results__row"><span>Broken Grains</span><span id="brokenVal">2.1%</span><span>≤ 3%</span><span class="status pass" id="brokenStatus">✓ Pass</span></div>
+        <div class="results__row"><span>Immature Grains</span><span id="immatureVal">4.0%</span><span>≤ 6%</span><span class="status pass" id="immatureStatus">✓ Pass</span></div>
+        <div class="results__row"><span>Foreign Matter</span><span id="fmVal">0.6%</span><span>≤ 1%</span><span class="status pass" id="fmStatus">✓ Pass</span></div>
+      </div>
+      <div class="card">
+        <h4>Key Visual Indicators</h4>
+        <p id="keyIndicators">Large, uniform, bright green grains with minimal defects.</p>
+        <p class="sub" id="exportEligibility">Export Eligible • Direct Export.</p>
+        <button class="btn btn-primary" type="button" id="goReport">Generate Report</button>
+      </div>
+    </section>
+
+    <section class="panel lot hidden" id="lotSection">
+      <div class="panel__head">
+        <h2>AI-Based Multiple Sample Consolidation (Lot Grading)</h2>
+        <p>Lower of weighted average or worst-case sample grade; configurable risk profiles.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <h4>Sample Grades</h4>
+          <label class="field">Top sample
+            <select id="topGrade">
+              <option>G1</option><option selected>G2</option><option>G3</option><option>G4</option>
+            </select>
+          </label>
+          <label class="field">Middle sample
+            <select id="midGrade">
+              <option>G1</option><option>G2</option><option selected>G3</option><option>G4</option>
+            </select>
+          </label>
+          <label class="field">Bottom sample
+            <select id="botGrade">
+              <option>G1</option><option>G2</option><option>G3</option><option selected>G4</option>
+            </select>
+          </label>
+        </div>
+        <div class="card">
+          <h4>Weights & Risk Profile</h4>
+          <label class="field">Risk profile
+            <select id="riskProfileSelect">
+              <option value="low">Low risk (even weighting)</option>
+              <option value="medium" selected>Medium risk (higher bottom)</option>
+              <option value="high">High risk export (strong bottom weight)</option>
+            </select>
+          </label>
+          <div class="weights">
+            <label class="field">Top weight <input type="number" id="topWeight" step="0.05" min="0" max="1" value="0.25"></label>
+            <label class="field">Middle weight <input type="number" id="midWeight" step="0.05" min="0" max="1" value="0.35"></label>
+            <label class="field">Bottom weight <input type="number" id="botWeight" step="0.05" min="0" max="1" value="0.40"></label>
+          </div>
+          <p class="muted">Weights auto-normalize to sum to 1.0</p>
+          <button class="btn btn-primary" type="button" id="recalcLot">Recalculate Lot Grade</button>
+        </div>
+        <div class="card">
+          <h4>Lot Grade Outputs</h4>
+          <p class="badge">Weighted Grade</p>
+          <p class="grade" id="weightedGrade">G2</p>
+          <p class="sub" id="weightedName">Export Select</p>
+          <p class="badge">Worst-Case Grade</p>
+          <p class="grade" id="worstGrade">G4</p>
+          <p class="sub" id="worstName">Processing Grade</p>
+          <p class="badge">Final Lot Grade</p>
+          <p class="grade" id="finalLot">G4</p>
+          <p class="sub" id="finalLotName">Processing Grade (lower of weighted vs worst-case)</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel report hidden" id="reportSection">
+      <div class="panel__head">
+        <h2>Quality Grading Report</h2>
+        <p>Generate a comprehensive buyer-ready report with all quality parameters and export recommendations.</p>
+      </div>
+      <div class="report__meta">
+        <div><span class="label">Lot/Batch ID</span><strong id="lotId">LOT-2025-1229</strong></div>
+        <div><span class="label">Date of Analysis</span><strong id="analysisDate">01 Jan 2026</strong></div>
+        <div><span class="label">Total Samples</span><strong id="totalSamples">3 (Top / Middle / Bottom)</strong></div>
+        <div><span class="label">Final Lot Grade</span><strong id="finalLotGrade">G2</strong></div>
+        <div><span class="label">Export Grade Name</span><strong id="exportGradeName">Export Select</strong></div>
+        <div><span class="label">Confidence Score</span><strong id="confidenceScore">94%</strong></div>
+        <div><span class="label">AI Risk Profile</span><strong id="riskProfile">Medium Risk</strong></div>
+        <div><span class="label">Worst Case Rule Applied</span><strong id="worstCaseRule">Lowest grade across samples enforced</strong></div>
+      </div>
+      <div class="report__summary">
+        <div>
+          <h4>Final Grade & Confidence</h4>
+          <p id="confidenceNote">No significant downgrade factors identified.</p>
+        </div>
+        <div>
+          <h4>Export Suitability</h4>
+          <p id="exportSuitability">Export Eligible • Recommended Use: Direct Export.</p>
+        </div>
+      </div>
+      <div class="report__disclaimer">
+        <h4>Important Disclaimers & Limitations</h4>
+        <ul>
+          <li>This report is based on AI-powered image analysis and is a preliminary quality assessment.</li>
+          <li>Laboratory testing is required for moisture, aflatoxin, pesticides, microbiology, and heavy metals.</li>
+          <li>Results may vary based on image quality, lighting conditions, and sample representation.</li>
+        </ul>
+        <p class="terms">By using this report you acknowledge the need for regulatory compliance and independent lab verification.</p>
+      </div>
+      <div class="report__actions">
+        <button class="btn btn-primary" type="button" id="printBtn">Print Report</button>
+        <button class="btn btn-ghost" type="button" id="downloadBtn">Download PDF</button>
+      </div>
+    </section>
+
+    <section class="panel" id="reporting-module">
+      <div class="panel__head">
+        <h2>Dedicated Reporting Module</h2>
+        <p>Buyer-ready PDFs with charts, evidence, and export suitability.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card"><h4>Lot Summary</h4><p>Dashboard for lot, samples (top/mid/bottom), confidence, risk profile.</p></div>
+        <div class="card"><h4>Sample Breakdown</h4><p>Parameter charts/tables, grain image evidence, downgrade factors.</p></div>
+        <div class="card"><h4>Branding & Formats</h4><p>Custom logos and buyer formats; output: PDF for buyers/inspectors/audit.</p></div>
+      </div>
+    </section>
+
+    <section class="panel" id="controls">
+      <div class="panel__head">
+        <h2>Human Override & Audit Control</h2>
+        <p>QC managers can intervene with full traceability.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card"><h4>Actions</h4><p>Accept grade, Downgrade grade, Flag for lab testing.</p></div>
+        <div class="card"><h4>Audit Log</h4><p>User, time, reason captured for every override.</p></div>
+        <div class="card"><h4>Compliance</h4><p>Aligns with export traceability needs; preserves history.</p></div>
+      </div>
+    </section>
+
+    <section class="panel" id="limitations">
+      <div class="panel__head">
+        <h2>Limitations</h2>
+        <p>Image-based analysis cannot detect moisture, aflatoxin, chemical residues, or microbial contamination. Lab testing required.</p>
+      </div>
+    </section>
+
+    <section class="panel" id="improvement">
+      <div class="panel__head">
+        <h2>Continuous Improvement</h2>
+        <p>Feedback loops keep models current.</p>
+      </div>
+      <div class="grid grid-4">
+        <div class="card"><h4>Buyer Feedback</h4><p>Capture claims and preferences to adjust thresholds.</p></div>
+        <div class="card"><h4>Seasonal Recalibration</h4><p>Adapt to harvest variability.</p></div>
+        <div class="card"><h4>Region Tuning</h4><p>Optimize for regional preferences.</p></div>
+        <div class="card"><h4>Model Retraining</h4><p>Periodic retraining with new labeled samples.</p></div>
+      </div>
+    </section>
+
+    <section class="panel" id="prompt">
+      <div class="panel__head">
+        <h2>Final Image Classification Prompt</h2>
+        <p>Instruction used by the model to classify a sample into exactly one grade (no rejections).</p>
+      </div>
+      <div class="prompt">
+        <p><strong>Task:</strong> Image-based classification of Moong dal (green gram)</p>
+        <p><strong>Instruction:</strong> Analyze the provided image and classify the Moong dal into exactly ONE grade. Do NOT reject the sample. Always assign the closest matching grade.</p>
+        <p><strong>Allowed grades:</strong> G1 (Export Prime) • G2 (Export Select) • G3 (Market Standard) • G4 (Processing Grade)</p>
+        <p><strong>Decision rules:</strong> mandatory assignment, no rejection, borderline cases → assign the LOWER grade.</p>
+        <p><strong>Output format:</strong> grade (G1|G2|G3|G4), confidence (High|Medium|Low), key visual indicators (short phrase).</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2024 MoongGrade - AI-Powered Agricultural Quality Inspection System</p>
+    <p class="footer__tag">Sort, Grade, Trade, Upgrade.</p>
+  </footer>
+</body>
+</html>
